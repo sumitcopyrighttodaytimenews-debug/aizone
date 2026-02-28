@@ -1,0 +1,5 @@
+{
+  "name": "LingoFlow",
+  "description": "An AI-powered English language learning platform featuring interactive lessons, vocabulary practice, and real-time AI conversation feedback.",
+  "requestFramePermissions": ["microphone"]
+}

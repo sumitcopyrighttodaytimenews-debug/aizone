@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-50: #fdfcfb;
+  --color-brand-100: #f5f2ed;
+  --color-brand-200: #e7e0d5;
+  --color-brand-300: #d1c3b1;
+  --color-brand-400: #b5a088;
+  --color-brand-500: #9a7f64;
+  --color-brand-600: #836951;
+  --color-brand-700: #6d5643;
+  --color-brand-800: #5a4839;
+  --color-brand-900: #4b3d31;
+  --color-brand-950: #28201a;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-50 text-brand-950 font-sans antialiased;
+  }
+}
+
+.glass {
+  @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-sm;
+}
+
+.card-hover {
+  @apply transition-all duration-300 hover:shadow-md hover:-translate-y-1;
+}
+
